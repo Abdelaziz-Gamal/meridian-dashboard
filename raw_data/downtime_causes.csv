@@ -1,0 +1,8 @@
+cause_id,cause_name,type
+C1,Machine Failure,unplanned
+C2,Material Shortage,Unplanned
+C3,Changeover,Planned
+C4,Scheduled Maintenance,planned
+C5,Power Outage,unplanned 
+C6,Operator Shortage,UNPLANNED
+C7,Quality Hold,unplanned

@@ -1,0 +1,4 @@
+factory_id,factory_name,city,country,latitude,longitude,opened_year
+F1,Meridian Cairo Plant,Cairo,Egypt,30.0444,31.2357,2012
+F2,Meridian Hamburg Plant,Hamburg DE,Germany,53.5511,9.9937,2005
+F3,Meridian Istanbul Plant,ISTANBUL,Turkey,41.0082,28.9784,2016

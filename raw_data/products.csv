@@ -1,0 +1,6 @@
+product_id,product_name,category,unit_cost,unit_price
+P1,Compact Fan Motor 0.5kW,Small Motors,42,68
+P2,Pump Motor 1.5kW,small motors,70,112
+P3,Conveyor Drive 5kW,Industrial Motors,210,330
+P4,Servo Motor 3kW,Industrial Motors ,260,395
+P5,Heavy Duty Motor 15kW,INDUSTRIAL MOTORS,640,760

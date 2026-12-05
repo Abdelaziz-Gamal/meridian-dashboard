@@ -1,0 +1,15 @@
+file,issue_type,row_count,description
+daily_production.csv,mixed_date_format,251,"dates written as DD/MM/YYYY or 'Mon D, YYYY' (rest are YYYY-MM-DD)"
+daily_production.csv,missing_value,100,runtime_hours left empty
+daily_production.csv,missing_value,100,avg_speed_units_per_hour left empty
+daily_production.csv,orphan_key,25,line_id 'L99' does not exist in production_lines.csv
+daily_production.csv,negative_units,7,produced_units made negative
+daily_production.csv,defective_gt_produced,8,defective_units larger than produced_units
+daily_production.csv,exact_duplicate_rows,50,extra copies of existing rows (file rows are shuffled)
+downtime_events.csv,mixed_date_format,166,"dates written as DD/MM/YYYY or 'Mon D, YYYY' (rest are YYYY-MM-DD)"
+downtime_events.csv,orphan_key,17,line_id 'L99' or cause_id 'C99' do not exist in their reference tables
+factories.csv,inconsistent_names,2,city spelled differently from the names used elsewhere (e.g. 'Hamburg DE')
+production_lines.csv,inconsistent_names,5,"factory prefix in line_name varies in case, spacing and suffix"
+products.csv,inconsistent_names,3,category varies in case and trailing space
+downtime_causes.csv,inconsistent_names,4,'planned'/'unplanned' varies in case and trailing space
+monthly_targets.csv,numbers_as_text,72,"target_units stored as text with thousands separators, e.g. '12,450'"

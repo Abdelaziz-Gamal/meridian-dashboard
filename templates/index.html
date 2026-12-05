@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Meridian Components dashboard</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+
+  <header class="topbar">
+    <div>
+      <h1>Meridian Components</h1>
+      <p class="subtitle">Production, quality and downtime across 3 factories (Jan 2024 - Dec 2025)</p>
+    </div>
+    <div class="filters">
+      <label>Factory <select id="filter-factory"></select></label>
+      <label>Year <select id="filter-year"></select></label>
+    </div>
+  </header>
+
+  <main>
+
+    <h2>1. How are we doing?</h2>
+    <section class="grid two">
+      <div class="card wide"><div id="chart-output-month" class="chart"></div></div>
+      <div class="card"><div id="chart-output-factory" class="chart"></div></div>
+      <div class="card"><div id="chart-target-actual" class="chart"></div></div>
+    </section>
+
+    <h2>2. Where are the problems?</h2>
+    <section class="grid two">
+      <div class="card"><div id="chart-defect-trend" class="chart"></div></div>
+      <div class="card"><div id="chart-pareto" class="chart"></div></div>
+      <div class="card wide"><div id="chart-downtime-cause" class="chart"></div></div>
+    </section>
+
+    <h2>3. What do we make and where?</h2>
+    <section class="grid two">
+      <div class="card"><div id="chart-product-mix" class="chart"></div></div>
+      <div class="card"><div id="chart-speed-defects" class="chart"></div></div>
+      <div class="card"><div id="chart-map" class="chart"></div></div>
+      <div class="card"><div id="chart-hierarchy" class="chart"></div></div>
+    </section>
+  </main>
+
+  <footer>Synthetic data made for the DSAI 203 project. Charts: amCharts 5.</footer>
+
+  <script src="https://cdn.amcharts.com/lib/5/index.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/xy.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/map.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/hierarchy.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/geodata/worldLow.js"></script>
+  <script src="https://cdn.amcharts.com/lib/5/themes/Animated.js"></script>
+  <script src="/static/js/shared.js"></script>
+  <script src="/static/js/charts_a.js"></script>
+  <script src="/static/js/charts_b.js"></script>
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
